@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Student Portal Suite">
+    <!-- The report listener is attached through @Listeners in BaseTest -->
+    <test name="Student Portal - Full Regression" preserve-order="true">
+        <classes>
+            <class name="com.student.tests.LoginTest"/>
+            <class name="com.student.tests.RegisterTest"/>
+            <class name="com.student.tests.DashboardTest"/>
+        </classes>
+    </test>
+</suite>
